@@ -1,0 +1,18 @@
+{
+  "name": "longest-common-prefix",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "description": "Solution for the Longest Common Prefix technical test (JavaScript/Node.js)",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "algorithm",
+    "string",
+    "prefix",
+    "technical-test"
+  ],
+  "author": "Thanayut Comnungkran",
+  "license": "MIT"
+}
